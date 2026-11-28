@@ -282,12 +282,12 @@ p { margin: 0 0 1em; }
 .reference-vice .overit { display: inline-block; margin-top: .8rem; color: var(--kremova); font-size: .92rem; text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 4px; }
 
 /* O mně */
-.text-sekce .obal { max-width: 760px; }
+.text-sekce .obal > *, .jak-pracuji .obal > * { max-width: 760px; }
+.text-sekce { padding-top: 40px; }
 .text-sekce h2 { margin-bottom: 1.6rem; }
 .text-sekce p { font-size: 1.1rem; }
-.osobne { padding-bottom: 24px; }
+.osobne { padding-top: 80px; padding-bottom: 24px; }
 .osobne p { font-family: var(--serif); font-size: 1.35rem; line-height: 1.5; }
 .jak-pracuji { text-align: left; }
-.jak-pracuji .obal { max-width: 760px; }
 .jak-pracuji h2 { color: var(--zlata); }
 .jak-pracuji .seznam-situaci li { color: var(--kremova); font-size: 1.12rem; }
