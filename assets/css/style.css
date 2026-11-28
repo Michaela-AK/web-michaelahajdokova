@@ -18,9 +18,9 @@
   --zlata: #C78E27;
   --kremova: #F6F2EC;
   --rezava: #73200E;
-  --text: #1E2A33;
-  --svetla: #FBF8F3;
-  --linka: #E4DCCF;
+  --text: #012840;
+  --svetla: #F6F2EC;
+  --linka: rgba(199, 142, 39, .35);
   --serif: "EB Garamond", Georgia, "Times New Roman", serif;
   --sans: "Fira Sans", "Segoe UI", Roboto, Arial, sans-serif;
   --sirka: 1120px;
@@ -42,7 +42,7 @@ a:focus-visible, .tlacitko:focus-visible, summary:focus-visible { outline: 2px s
 
 .obal { width: 100%; max-width: var(--sirka); margin: 0 auto; padding: 0 24px; }
 .preskocit { position: absolute; left: -9999px; }
-.preskocit:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+.preskocit:focus { left: 16px; top: 16px; background: var(--kremova); padding: 8px 12px; z-index: 10; }
 
 h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--modra); line-height: 1.2; margin: 0 0 .5em; }
 h1 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); letter-spacing: -0.01em; }
@@ -73,8 +73,8 @@ p { margin: 0 0 1em; }
   border-radius: 3px;
   transition: background .2s ease;
 }
-.tlacitko:hover { background: #0B3B5A; }
-.drobne { font-size: .92rem; color: #55606A; margin-top: .7rem; }
+.tlacitko:hover { opacity: .88; }
+.drobne { font-size: .92rem; color: var(--modra); opacity: .75; margin-top: .7rem; }
 
 .odkaz-dal {
   font-weight: 500;
@@ -91,7 +91,7 @@ p { margin: 0 0 1em; }
 .logo span { display: block; font-family: var(--sans); font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--zlata); margin-top: 4px; }
 .menu ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 28px; }
 .menu a { color: var(--kremova); text-decoration: none; font-size: .97rem; }
-.menu a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 6px; }
+.menu a:hover { color: var(--kremova); text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 6px; }
 .menu .menu-hovor { border: 1px solid var(--zlata); padding: .5rem 1rem; border-radius: 3px; }
 .menu .menu-hovor:hover { background: var(--zlata); color: var(--modra); text-decoration: none; }
 .menu-prepinac { display: none; }
@@ -108,19 +108,19 @@ p { margin: 0 0 1em; }
 .foto { position: relative; }
 .foto::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1.5px solid var(--zlata); z-index: 0; }
 .foto img, .foto .zastupna { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.zastupna { background: #E7DFD3; display: flex; align-items: center; justify-content: center; text-align: center; color: #6B5F4F; font-size: .95rem; padding: 24px; }
+.zastupna { background: rgba(1, 40, 64, .07); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--modra); font-size: .95rem; padding: 24px; }
 
 /* Co řeším */
 .oblasti { background: var(--svetla); border-top: 1px solid var(--linka); border-bottom: 1px solid var(--linka); }
 .oblasti .uvod-sekce { max-width: 40em; margin-bottom: 48px; }
 .dlazdice { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-bottom: 44px; }
-.dlazdice article { background: #fff; border-top: 3px solid var(--zlata); padding: 32px 32px 28px; }
+.dlazdice article { background: var(--kremova); border: 1px solid var(--linka); border-top: 3px solid var(--zlata); padding: 32px 32px 28px; }
 .dlazdice h3 { margin-bottom: .6rem; }
 .dlazdice p { margin: 0; }
 
 /* Reference */
 .reference { background: var(--modra); color: var(--kremova); text-align: center; padding: 120px 0; position: relative; overflow: hidden; }
-.reference .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 620px; height: 620px; background: #2A5878; opacity: .4; }
+.reference .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 620px; height: 620px; background: var(--kremova); opacity: .09; }
 .reference .obal { position: relative; }
 .reference blockquote { margin: 0 auto; max-width: 50rem; }
 .reference blockquote p { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 2.7vw, 2.05rem); line-height: 1.45; margin-bottom: 1.6rem; }
@@ -139,10 +139,10 @@ p { margin: 0 0 1em; }
 .vyzva .obal { position: relative; max-width: 780px; }
 .vyzva .zlata-linka { margin: 1.4rem auto; }
 .vyzva .tlacitko { margin-top: .6rem; }
-.vyzva .mekka { margin-top: 1.4rem; font-size: .98rem; color: #55606A; }
+.vyzva .mekka { margin-top: 1.4rem; font-size: .98rem; color: var(--modra); opacity: .8; }
 
 /* Patička */
-.paticka { background: var(--modra); color: #D9D3C8; font-size: .93rem; padding: 64px 0 32px; }
+.paticka { background: var(--modra); color: rgba(246, 242, 236, .85); font-size: .93rem; padding: 64px 0 32px; }
 .paticka a { color: var(--kremova); }
 .paticka .sloupce { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
 .paticka h2 { font-size: 1.3rem; color: var(--kremova); margin-bottom: .8rem; }
