@@ -98,7 +98,7 @@ p { margin: 0 0 1em; }
 
 /* Sekce */
 .sekce { padding: 96px 0; position: relative; overflow: hidden; }
-.vodoznak { position: absolute; pointer-events: none; opacity: .13; width: 560px; height: 560px; background: url("../img/ruzice.svg") no-repeat center / contain; }
+.vodoznak { position: absolute; pointer-events: none; opacity: .14; width: 560px; height: 560px; background: var(--zlata); -webkit-mask: url("../img/ruzice.png") no-repeat center / contain; mask: url("../img/ruzice.png") no-repeat center / contain; }
 
 .uvod { padding: 80px 0 96px; }
 .uvod .vodoznak { right: -180px; top: -120px; }
@@ -119,13 +119,14 @@ p { margin: 0 0 1em; }
 .dlazdice p { margin: 0; }
 
 /* Reference */
-.reference { background: var(--modra); color: var(--kremova); text-align: center; padding: 104px 0; }
-.reference blockquote { margin: 0 auto; max-width: 46rem; }
-.reference blockquote p { font-family: var(--serif); font-style: italic; font-size: clamp(1.45rem, 2.6vw, 1.95rem); line-height: 1.45; margin-bottom: 1.6rem; }
+.reference { background: var(--modra); color: var(--kremova); text-align: center; padding: 120px 0; position: relative; overflow: hidden; }
+.reference .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 620px; height: 620px; background: #2A5878; opacity: .4; }
+.reference .obal { position: relative; }
+.reference blockquote { margin: 0 auto; max-width: 50rem; }
+.reference blockquote p { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 2.7vw, 2.05rem); line-height: 1.45; margin-bottom: 1.6rem; }
 .reference blockquote p::before { content: "„"; color: var(--zlata); }
 .reference blockquote p::after { content: "“"; color: var(--zlata); }
-.reference cite { font-style: normal; font-family: var(--sans); color: var(--zlata); letter-spacing: .04em; }
-.reference .zlata-linka { margin: 0 auto 2rem; }
+.reference cite { font-style: normal; font-family: var(--serif); font-size: 1.35rem; color: var(--zlata); }
 
 /* O mně krátce */
 .omne .obal { display: grid; grid-template-columns: .8fr 1.2fr; gap: 72px; align-items: center; }
