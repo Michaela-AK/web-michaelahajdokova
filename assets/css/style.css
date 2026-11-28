@@ -1,0 +1,178 @@
+/* Písma uložená přímo na webu (bez Google Fonts, bez cookies) */
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/eb-garamond-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/eb-garamond-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/eb-garamond-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/eb-garamond-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/eb-garamond-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/eb-garamond-latin-ext-400-italic.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/eb-garamond-latin-400-italic.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/fira-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/fira-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/fira-sans-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/fira-sans-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* Barvy podle Co už platí */
+:root {
+  --modra: #012840;
+  --zlata: #C78E27;
+  --kremova: #F6F2EC;
+  --rezava: #73200E;
+  --text: #1E2A33;
+  --svetla: #FBF8F3;
+  --linka: #E4DCCF;
+  --serif: "EB Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Fira Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  --sirka: 1120px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--kremova);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--modra); }
+a:focus-visible, .tlacitko:focus-visible, summary:focus-visible { outline: 2px solid var(--zlata); outline-offset: 3px; }
+
+.obal { width: 100%; max-width: var(--sirka); margin: 0 auto; padding: 0 24px; }
+.preskocit { position: absolute; left: -9999px; }
+.preskocit:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--modra); line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.8rem, 3.2vw, 2.4rem); }
+h3 { font-size: 1.45rem; }
+p { margin: 0 0 1em; }
+
+.popisek {
+  font-family: var(--sans);
+  font-size: .82rem;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--rezava);
+  margin-bottom: 1.1rem;
+}
+.zlata-linka { width: 72px; height: 3px; background: var(--zlata); border: 0; margin: 1.4rem 0; }
+
+.tlacitko {
+  display: inline-block;
+  background: var(--modra);
+  color: var(--kremova);
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 1.02rem;
+  text-decoration: none;
+  padding: .95rem 1.8rem;
+  border-radius: 3px;
+  transition: background .2s ease;
+}
+.tlacitko:hover { background: #0B3B5A; }
+.drobne { font-size: .92rem; color: #55606A; margin-top: .7rem; }
+
+.odkaz-dal {
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid var(--zlata);
+  padding-bottom: 2px;
+}
+.odkaz-dal:hover { border-bottom-width: 2px; }
+
+/* Hlavička */
+.hlavicka { background: var(--modra); color: var(--kremova); }
+.hlavicka .obal { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: 24px; }
+.logo { color: var(--kremova); text-decoration: none; font-family: var(--serif); font-size: 1.45rem; line-height: 1.1; }
+.logo span { display: block; font-family: var(--sans); font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--zlata); margin-top: 4px; }
+.menu ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 28px; }
+.menu a { color: var(--kremova); text-decoration: none; font-size: .97rem; }
+.menu a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 6px; }
+.menu .menu-hovor { border: 1px solid var(--zlata); padding: .5rem 1rem; border-radius: 3px; }
+.menu .menu-hovor:hover { background: var(--zlata); color: var(--modra); text-decoration: none; }
+.menu-prepinac { display: none; }
+
+/* Sekce */
+.sekce { padding: 96px 0; position: relative; overflow: hidden; }
+.vodoznak { position: absolute; pointer-events: none; opacity: .13; width: 560px; height: 560px; background: url("../img/ruzice.svg") no-repeat center / contain; }
+
+.uvod { padding: 80px 0 96px; }
+.uvod .vodoznak { right: -180px; top: -120px; }
+.uvod .obal { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; position: relative; }
+.podnadpis { font-size: 1.18rem; max-width: 34em; }
+
+.foto { position: relative; }
+.foto::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1.5px solid var(--zlata); z-index: 0; }
+.foto img, .foto .zastupna { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.zastupna { background: #E7DFD3; display: flex; align-items: center; justify-content: center; text-align: center; color: #6B5F4F; font-size: .95rem; padding: 24px; }
+
+/* Co řeším */
+.oblasti { background: var(--svetla); border-top: 1px solid var(--linka); border-bottom: 1px solid var(--linka); }
+.oblasti .uvod-sekce { max-width: 40em; margin-bottom: 48px; }
+.dlazdice { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-bottom: 44px; }
+.dlazdice article { background: #fff; border-top: 3px solid var(--zlata); padding: 32px 32px 28px; }
+.dlazdice h3 { margin-bottom: .6rem; }
+.dlazdice p { margin: 0; }
+
+/* Reference */
+.reference { background: var(--modra); color: var(--kremova); text-align: center; padding: 104px 0; }
+.reference blockquote { margin: 0 auto; max-width: 46rem; }
+.reference blockquote p { font-family: var(--serif); font-style: italic; font-size: clamp(1.45rem, 2.6vw, 1.95rem); line-height: 1.45; margin-bottom: 1.6rem; }
+.reference blockquote p::before { content: "„"; color: var(--zlata); }
+.reference blockquote p::after { content: "“"; color: var(--zlata); }
+.reference cite { font-style: normal; font-family: var(--sans); color: var(--zlata); letter-spacing: .04em; }
+.reference .zlata-linka { margin: 0 auto 2rem; }
+
+/* O mně krátce */
+.omne .obal { display: grid; grid-template-columns: .8fr 1.2fr; gap: 72px; align-items: center; }
+.omne .foto::after { inset: 18px 18px -18px -18px; }
+.omne p { font-size: 1.12rem; max-width: 34em; }
+
+/* Závěrečná výzva */
+.vyzva { background: var(--svetla); border-top: 1px solid var(--linka); text-align: center; }
+.vyzva .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 640px; height: 640px; opacity: .09; }
+.vyzva .obal { position: relative; max-width: 780px; }
+.vyzva .zlata-linka { margin: 1.4rem auto; }
+.vyzva .tlacitko { margin-top: .6rem; }
+.vyzva .mekka { margin-top: 1.4rem; font-size: .98rem; color: #55606A; }
+
+/* Patička */
+.paticka { background: var(--modra); color: #D9D3C8; font-size: .93rem; padding: 64px 0 32px; }
+.paticka a { color: var(--kremova); }
+.paticka .sloupce { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
+.paticka h2 { font-size: 1.3rem; color: var(--kremova); margin-bottom: .8rem; }
+.paticka .jmeno { font-family: var(--serif); font-size: 1.5rem; color: var(--kremova); margin-bottom: .2rem; }
+.paticka .role { color: var(--zlata); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 1rem; }
+.paticka ul { list-style: none; margin: 0; padding: 0; }
+.paticka li { margin-bottom: .4rem; }
+.paticka .spodek { border-top: 1px solid rgba(246, 242, 236, .18); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .85rem; }
+
+/* Mobil */
+@media (max-width: 900px) {
+  .sekce { padding: 72px 0; }
+  .uvod { padding: 48px 0 72px; }
+  .uvod .obal, .omne .obal { grid-template-columns: 1fr; gap: 48px; }
+  .uvod .foto, .omne .foto { max-width: 360px; }
+  .omne .foto { order: -1; }
+  .dlazdice { grid-template-columns: 1fr; }
+  .paticka .sloupce { grid-template-columns: 1fr; gap: 28px; }
+  .vodoznak { width: 380px; height: 380px; }
+}
+@media (max-width: 760px) {
+  .obal { padding: 0 20px; }
+  .menu-prepinac { display: block; }
+  .menu-prepinac summary { list-style: none; cursor: pointer; color: var(--kremova); border: 1px solid rgba(246,242,236,.4); padding: .45rem .9rem; border-radius: 3px; font-size: .95rem; }
+  .menu-prepinac summary::-webkit-details-marker { display: none; }
+  .menu-prepinac[open] summary { border-color: var(--zlata); }
+  .menu-prepinac .menu { position: absolute; left: 0; right: 0; top: 76px; background: var(--modra); padding: 8px 20px 24px; z-index: 5; border-top: 1px solid rgba(246,242,236,.15); }
+  .menu-prepinac .menu ul { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .menu-sirka { display: none; }
+  .hlavicka { position: relative; }
+  .dlazdice article { padding: 26px 22px; }
+}
+@media (min-width: 761px) { .menu-prepinac { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
