@@ -311,3 +311,5 @@ p { margin: 0 0 1em; }
 @media (max-width: 900px) { .kontakt-mrizka { grid-template-columns: 1fr; gap: 48px; } }
 .kontakt-dalsi .obal { max-width: 860px; }
 .kontakt-dalsi .kontakt-mrizka { gap: 56px; }
+.nepovinne { font-weight: 400; opacity: .75; }
+.napoveda { font-size: .9rem; opacity: .8; margin: -.15rem 0 .45rem; }

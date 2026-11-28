@@ -86,8 +86,11 @@
               <input id="jmeno" name="jmeno" type="text" autocomplete="name" required>
               <label for="email">E-mail</label>
               <input id="email" name="email" type="email" autocomplete="email" required>
+              <label for="telefon">Telefon <span class="nepovinne">(nepovinné, pokud chcete, abych vám zavolala)</span></label>
+              <input id="telefon" name="telefon" type="tel" autocomplete="tel">
               <label for="zprava">Zpráva</label>
-              <textarea id="zprava" name="zprava" rows="6" required></textarea>
+              <p class="napoveda" id="zprava-napoveda">Stačí pár vět: co vás trápí, nebo na co se chcete zeptat.</p>
+              <textarea id="zprava" name="zprava" rows="6" required aria-describedby="zprava-napoveda"></textarea>
               <div class="past" aria-hidden="true"><label for="web">Nevyplňujte</label><input id="web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
               <button class="tlacitko" type="submit">Odeslat zprávu</button>
               <p class="drobne">Jak zpracovávám osobní údaje, najdete v <a href="../zasady-zpracovani-osobnich-udaju/">Zásadách zpracování osobních údajů</a>.</p>
