@@ -152,6 +152,41 @@ p { margin: 0 0 1em; }
 .paticka li { margin-bottom: .4rem; }
 .paticka .spodek { border-top: 1px solid rgba(246, 242, 236, .18); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .85rem; }
 
+
+/* Podstránky */
+.uvod-podstranka .obal { grid-template-columns: 1fr; max-width: 860px; margin-left: auto; margin-right: auto; }
+.uvod-podstranka .podnadpis { max-width: 40em; }
+.menu a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 6px; }
+
+.znate { border-top: 1px solid var(--linka); }
+.znate .obal, .nepomuzu .obal { max-width: 860px; }
+.seznam-situaci { list-style: none; margin: 1.6rem 0 0; padding: 0; }
+.seznam-situaci li { position: relative; padding: .9rem 0 .9rem 2rem; border-bottom: 1px solid var(--linka); font-size: 1.08rem; }
+.seznam-situaci li::before { content: ""; position: absolute; left: 0; top: 1.45rem; width: 14px; height: 2px; background: var(--zlata); }
+
+.oblasti-detail { border-top: 1px solid var(--linka); padding-top: 72px; }
+.oblast { padding: 48px 0; border-bottom: 1px solid var(--linka); scroll-margin-top: 24px; }
+.oblast:first-child { padding-top: 0; }
+.oblast h2 { margin-bottom: 1.6rem; }
+.oblast-mrizka { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 40px; }
+.oblast-mrizka h3.popisek { font-size: .78rem; margin-bottom: .6rem; }
+.oblast-mrizka p { margin: 0; }
+.aplikace { margin-top: 56px; border: 1px solid var(--linka); border-top: 3px solid var(--zlata); padding: 36px 40px; max-width: 760px; }
+.aplikace h2 { font-size: 1.6rem; }
+.aplikace p { margin: 0; font-size: 1.08rem; }
+
+.ai-blok { text-align: left; }
+.ai-blok .obal { max-width: 860px; }
+.ai-blok h2 { color: var(--zlata); }
+.ai-blok p { font-size: 1.12rem; margin: 0; }
+
+.nepomuzu { border-bottom: 1px solid var(--linka); }
+
+@media (max-width: 900px) {
+  .oblast-mrizka { grid-template-columns: 1fr; gap: 24px; }
+  .aplikace { padding: 28px 22px; }
+}
+
 /* Mobil */
 @media (max-width: 900px) {
   .sekce { padding: 72px 0; }
