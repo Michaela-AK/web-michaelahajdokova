@@ -238,13 +238,13 @@ p { margin: 0 0 1em; }
 .kroky { list-style: none; margin: 0; padding: 0; counter-reset: krok; }
 .kroky li { counter-increment: krok; position: relative; padding: 0 0 2rem 4.2rem; }
 .kroky li:last-child { padding-bottom: 0; }
-.kroky li::before { content: counter(krok); position: absolute; left: 0; top: -.35rem; font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--zlata); width: 2.8rem; text-align: center; }
+.kroky li::before { content: counter(krok) "."; position: absolute; left: 0; top: -.35rem; font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--zlata); width: 2.8rem; text-align: center; }
 .kroky h3 { color: var(--kremova); font-size: 1.5rem; margin-bottom: .3rem; }
 .kroky p { margin: 0; font-size: 1.08rem; color: rgba(246, 242, 236, .9); }
 
 .ceny h2 { margin-bottom: 48px; }
-.karty { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; align-items: start; }
-.karta { border: 1px solid var(--linka); border-radius: 10px; padding: 32px 28px 28px; }
+.karty { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; align-items: stretch; }
+.karta { display: flex; flex-direction: column; border: 1px solid var(--linka); border-radius: 10px; padding: 32px 28px 28px; }
 .karta h3 { margin-bottom: 1.2rem; }
 .cenik { list-style: none; margin: 0 0 1.6rem; padding: 0; }
 .cenik li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: .35rem 0; }
@@ -252,7 +252,9 @@ p { margin: 0 0 1em; }
 .cenik small { font-family: var(--sans); font-weight: 400; font-size: .85rem; }
 .karta p { font-size: 1rem; }
 .karta .seznam-kratky { margin: 0 0 1.2rem; }
-.karta-pozn { font-size: .95rem; opacity: .8; margin: 0; }
+.karta-pozn { font-size: .95rem; opacity: .8; margin: auto 0 0; padding-top: .4rem; }
+.cenik { min-height: 10.2rem; }
+@media (max-width: 900px) { .cenik { min-height: 0; } }
 .ceny-pozn { margin-top: 2.4rem; }
 
 .otazky { padding-top: 24px; }
