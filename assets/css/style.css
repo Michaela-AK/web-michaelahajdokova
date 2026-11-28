@@ -273,3 +273,10 @@ p { margin: 0 0 1em; }
   .kroky li::before { font-size: 2.2rem; width: 2.2rem; }
   .karta { padding: 26px 22px; }
 }
+
+/* Reference */
+.reference-vice .vodoznak { top: 30%; }
+.reference-vice blockquote + blockquote { margin-top: 88px; }
+.reference-vice blockquote p { font-size: clamp(1.3rem, 2.2vw, 1.65rem); }
+.reference-vice cite { display: block; }
+.reference-vice .overit { display: inline-block; margin-top: .8rem; color: var(--kremova); font-size: .92rem; text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 4px; }
