@@ -108,13 +108,22 @@ p { margin: 0 0 1em; }
 .foto { position: relative; }
 .foto::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1.5px solid var(--zlata); z-index: 0; }
 .foto img, .foto .zastupna { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.zastupna { background: rgba(1, 40, 64, .07); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--modra); font-size: .95rem; padding: 24px; }
+.zastupna { background: linear-gradient(rgba(1, 40, 64, .07), rgba(1, 40, 64, .07)), var(--kremova); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--modra); font-size: .95rem; padding: 24px; }
 
 /* Co řeším */
 .oblasti { background: var(--svetla); border-top: 1px solid var(--linka); border-bottom: 1px solid var(--linka); }
-.oblasti .uvod-sekce { max-width: 40em; margin-bottom: 48px; }
+.oblasti .uvod-sekce { max-width: 40em; margin: 0 auto 48px; text-align: center; }
 .dlazdice { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-bottom: 44px; }
-.dlazdice article { background: var(--kremova); border: 1px solid var(--linka); border-top: 3px solid var(--zlata); padding: 32px 32px 28px; }
+.dlazdice-polozka { display: flex; flex-direction: column; background: var(--kremova); border: 1px solid var(--linka); border-radius: 10px; padding: 30px 30px 26px; text-decoration: none; color: var(--text); transition: border-color .2s ease, transform .2s ease; }
+.dlazdice-polozka:hover { border-color: var(--zlata); transform: translateY(-2px); }
+.dlazdice-polozka p { flex: 1; }
+.dlazdice-polozka .vice { margin-top: 1rem; font-weight: 500; font-size: .95rem; color: var(--modra); }
+.dlazdice-polozka .vice::after { content: " →"; color: var(--zlata); }
+.na-stred { text-align: center; }
+.tlacitko-obrys { display: inline-block; border: 1.5px solid var(--modra); color: var(--modra); border-radius: 3px; padding: .85rem 1.6rem; text-decoration: none; font-weight: 500; }
+.tlacitko-obrys:hover { background: var(--modra); color: var(--kremova); }
+.cta-skupina { display: inline-flex; flex-direction: column; align-items: center; }
+.cta-skupina .drobne { margin-bottom: 0; }
 .dlazdice h3 { margin-bottom: .6rem; }
 .dlazdice p { margin: 0; }
 
@@ -213,7 +222,7 @@ p { margin: 0 0 1em; }
   .menu-prepinac .menu ul { flex-direction: column; align-items: flex-start; gap: 16px; }
   .menu-sirka { display: none; }
   .hlavicka { position: relative; }
-  .dlazdice article { padding: 26px 22px; }
+  .dlazdice-polozka { padding: 24px 22px; }
 }
 @media (min-width: 761px) { .menu-prepinac { display: none; } }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .dlazdice-polozka:hover { transform: none; } }
