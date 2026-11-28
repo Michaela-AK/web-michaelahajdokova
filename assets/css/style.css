@@ -313,3 +313,12 @@ p { margin: 0 0 1em; }
 .kontakt-dalsi .kontakt-mrizka { gap: 56px; }
 .nepovinne { font-weight: 400; opacity: .75; }
 .napoveda { font-size: .9rem; opacity: .8; margin: -.15rem 0 .45rem; }
+
+/* Právní stránka */
+.pravni { padding-top: 24px; }
+.pravni .obal { max-width: 860px; }
+.pravni h2 { font-size: 1.7rem; margin: 2.6rem 0 .8rem; }
+.pravni h2:first-child { margin-top: 0; }
+.pravni h3 { font-size: 1.25rem; margin: 1.6rem 0 .4rem; }
+.pravni .seznam-kratky { margin: 0 0 1em; }
+.pravni mark { background: rgba(199,142,39,.25); color: var(--text); padding: 0 .2em; }
