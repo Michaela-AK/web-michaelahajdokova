@@ -93,7 +93,7 @@ p { margin: 0 0 1em; }
 .menu a { color: var(--kremova); text-decoration: none; font-size: .97rem; }
 .menu a:hover { color: var(--kremova); text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 6px; }
 .menu .menu-hovor { border: 1px solid var(--zlata); padding: .5rem 1rem; border-radius: 3px; }
-.menu .menu-hovor:hover { background: var(--zlata); color: var(--modra); text-decoration: none; }
+.menu .menu-hovor:hover { background: var(--kremova); color: var(--modra); border-color: var(--kremova); text-decoration: none; }
 .menu-prepinac { display: none; }
 
 /* Sekce */
@@ -159,20 +159,26 @@ p { margin: 0 0 1em; }
 .menu a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 6px; }
 
 .znate { border-top: 1px solid var(--linka); }
-.znate .obal, .nepomuzu .obal { max-width: 860px; }
+.znate .obal, .nepomuzu .obal, .oblasti-detail .obal { max-width: 860px; }
 .seznam-situaci { list-style: none; margin: 1.6rem 0 0; padding: 0; }
 .seznam-situaci li { position: relative; padding: .9rem 0 .9rem 2rem; border-bottom: 1px solid var(--linka); font-size: 1.08rem; }
-.seznam-situaci li::before { content: ""; position: absolute; left: 0; top: 1.45rem; width: 14px; height: 2px; background: var(--zlata); }
+.seznam-situaci li::before { content: ""; position: absolute; left: 2px; top: 1.32rem; width: 10px; height: 10px; border: 2px solid var(--zlata); border-radius: 50%; }
 
 .oblasti-detail { border-top: 1px solid var(--linka); padding-top: 72px; }
-.oblast { padding: 48px 0; border-bottom: 1px solid var(--linka); scroll-margin-top: 24px; }
+.rozcestnik { list-style: none; margin: 2rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.rozcestnik a { display: inline-block; border: 1px solid var(--zlata); border-radius: 3px; padding: .5rem 1rem; text-decoration: none; font-size: .95rem; }
+.rozcestnik a:hover { background: var(--modra); color: var(--kremova); border-color: var(--modra); }
+.oblast { padding: 56px 0; border-bottom: 1px solid var(--linka); scroll-margin-top: 24px; max-width: 760px; }
 .oblast:first-child { padding-top: 0; }
-.oblast h2 { margin-bottom: 1.6rem; }
-.oblast-mrizka { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 40px; }
-.oblast-mrizka h3.popisek { font-size: .78rem; margin-bottom: .6rem; }
+.oblast h2 { margin-bottom: 2rem; }
+.oblast-mrizka { display: block; }
+.oblast .dnes { font-family: var(--serif); font-size: 1.4rem; line-height: 1.45; margin-bottom: 1.6rem; }
+.oblast .udelam { margin-bottom: 1.6rem; }
+.oblast .zmena { border-left: 3px solid var(--zlata); padding: .2rem 0 .2rem 1.2rem; }
+.oblast-mrizka h3.popisek { font-size: .78rem; margin-bottom: .5rem; }
 .oblast-mrizka p { margin: 0; }
-.aplikace { margin-top: 56px; border: 1px solid var(--linka); border-top: 3px solid var(--zlata); padding: 36px 40px; max-width: 760px; }
-.aplikace h2 { font-size: 1.6rem; }
+.aplikace { padding: 56px 0 0; max-width: 760px; }
+.aplikace h2 { margin-bottom: 1.6rem; }
 .aplikace p { margin: 0; font-size: 1.08rem; }
 
 .ai-blok { text-align: left; }
@@ -184,7 +190,6 @@ p { margin: 0 0 1em; }
 
 @media (max-width: 900px) {
   .oblast-mrizka { grid-template-columns: 1fr; gap: 24px; }
-  .aplikace { padding: 28px 22px; }
 }
 
 /* Mobil */
