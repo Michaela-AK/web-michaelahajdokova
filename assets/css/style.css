@@ -230,3 +230,43 @@ p { margin: 0 0 1em; }
 }
 @media (min-width: 761px) { .menu-prepinac { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } .dlazdice-polozka:hover { transform: none; } }
+
+/* Spolupráce a ceny */
+.kroky-blok { text-align: left; }
+.kroky-blok .obal { max-width: 860px; }
+.kroky-blok h2 { color: var(--zlata); margin-bottom: 2.4rem; }
+.kroky { list-style: none; margin: 0; padding: 0; counter-reset: krok; }
+.kroky li { counter-increment: krok; position: relative; padding: 0 0 2rem 4.2rem; }
+.kroky li:last-child { padding-bottom: 0; }
+.kroky li::before { content: counter(krok); position: absolute; left: 0; top: -.35rem; font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--zlata); width: 2.8rem; text-align: center; }
+.kroky h3 { color: var(--kremova); font-size: 1.5rem; margin-bottom: .3rem; }
+.kroky p { margin: 0; font-size: 1.08rem; color: rgba(246, 242, 236, .9); }
+
+.ceny h2 { margin-bottom: 48px; }
+.karty { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; align-items: start; }
+.karta { border: 1px solid var(--linka); border-radius: 10px; padding: 32px 28px 28px; }
+.karta h3 { margin-bottom: 1.2rem; }
+.cenik { list-style: none; margin: 0 0 1.6rem; padding: 0; }
+.cenik li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: .35rem 0; }
+.cenik strong { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; white-space: nowrap; }
+.cenik small { font-family: var(--sans); font-weight: 400; font-size: .85rem; }
+.karta p { font-size: 1rem; }
+.karta .seznam-kratky { margin: 0 0 1.2rem; }
+.karta-pozn { font-size: .95rem; opacity: .8; margin: 0; }
+.ceny-pozn { margin-top: 2.4rem; }
+
+.otazky { padding-top: 24px; }
+.otazky .obal { max-width: 860px; }
+.otazky h2 { margin-bottom: 2rem; }
+.otazka { margin-bottom: 1.8rem; }
+.otazka h3 { font-size: 1.35rem; margin-bottom: .4rem; }
+.otazka p { margin: 0; font-size: 1.05rem; }
+
+@media (max-width: 900px) {
+  .karty { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+}
+@media (max-width: 760px) {
+  .kroky li { padding-left: 3.4rem; }
+  .kroky li::before { font-size: 2.2rem; width: 2.2rem; }
+  .karta { padding: 26px 22px; }
+}
