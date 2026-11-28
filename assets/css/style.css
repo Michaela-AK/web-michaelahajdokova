@@ -291,3 +291,23 @@ p { margin: 0 0 1em; }
 .jak-pracuji { text-align: left; }
 .jak-pracuji h2 { color: var(--zlata); }
 .jak-pracuji .seznam-situaci li { color: var(--kremova); font-size: 1.12rem; }
+
+/* Kontakt */
+.kontakt-hovor { padding: 80px 0; }
+.kontakt-hovor h2 { color: var(--zlata); }
+.kontakt-hovor p { font-size: 1.12rem; margin-bottom: 1.6rem; }
+.tlacitko-svetle { background: var(--kremova); color: var(--modra); }
+.kontakt-mrizka { display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: start; }
+.formular { display: flex; flex-direction: column; }
+.formular label { font-weight: 500; font-size: .95rem; margin: 1rem 0 .35rem; }
+.formular input, .formular textarea { font: inherit; color: var(--text); background: var(--kremova); border: 1px solid var(--linka); border-radius: 6px; padding: .75rem .9rem; }
+.formular input:focus, .formular textarea:focus { outline: 2px solid var(--zlata); outline-offset: 1px; border-color: var(--zlata); }
+.formular .tlacitko { align-self: flex-start; margin-top: 1.6rem; border: 0; cursor: pointer; }
+.formular .drobne { margin-top: 1rem; }
+.past { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.kontakt-udaje h3 { font-size: 1.3rem; margin: 2rem 0 .3rem; }
+.kontakt-udaje h3:first-child { margin-top: .4rem; }
+.kontakt-udaje p { margin: 0; }
+@media (max-width: 900px) { .kontakt-mrizka { grid-template-columns: 1fr; gap: 48px; } }
+.kontakt-dalsi .obal { max-width: 860px; }
+.kontakt-dalsi .kontakt-mrizka { gap: 56px; }
