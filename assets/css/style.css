@@ -138,9 +138,10 @@ p { margin: 0 0 1em; }
 .reference cite { font-style: normal; font-family: var(--serif); font-size: 1.35rem; color: var(--zlata); }
 
 /* O mně krátce */
-.omne .obal { display: grid; grid-template-columns: .8fr 1.2fr; gap: 72px; align-items: center; }
+.omne .obal { max-width: 760px; text-align: center; }
+.omne { padding: 72px 0; }
 .omne .foto::after { inset: 18px 18px -18px -18px; }
-.omne p { font-size: 1.12rem; max-width: 34em; }
+.omne p:not(.popisek) { font-size: 1.2rem; font-family: var(--serif); line-height: 1.55; }
 
 /* Závěrečná výzva */
 .vyzva { background: var(--svetla); text-align: center; }
