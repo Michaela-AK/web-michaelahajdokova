@@ -251,9 +251,10 @@ p { margin: 0 0 1em; }
 .cenik strong { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; white-space: nowrap; }
 .cenik small { font-family: var(--sans); font-weight: 400; font-size: .85rem; }
 .karta p { font-size: 1rem; }
-.karta .seznam-kratky { margin: 0 0 1.2rem; }
+.karta .seznam-kratky { margin: 0; }
+.karta-popis { font-family: var(--serif); font-size: 1.15rem !important; line-height: 1.4; min-height: 3.2rem; margin-bottom: .6rem; }
 .karta-pozn { font-size: .95rem; opacity: .8; margin: auto 0 0; padding-top: .4rem; }
-.cenik { min-height: 10.2rem; }
+.cenik { min-height: 12.6rem; }
 @media (max-width: 900px) { .cenik { min-height: 0; } }
 .ceny-pozn { margin-top: 2.4rem; }
 
