@@ -172,7 +172,7 @@ p { margin: 0 0 1em; }
 .znate .obal, .nepomuzu .obal, .oblasti-detail .obal { max-width: 860px; }
 .seznam-situaci { list-style: none; margin: 1.6rem 0 0; padding: 0; }
 .seznam-situaci li { position: relative; padding: .55rem 0 .55rem 2rem; font-size: 1.08rem; }
-.seznam-situaci li::before { content: ""; position: absolute; left: 2px; top: .98rem; width: 10px; height: 10px; border: 2px solid var(--zlata); border-radius: 50%; }
+.seznam-situaci li::before { content: ""; position: absolute; left: 2px; top: .98rem; width: 9px; height: 9px; background: var(--zlata); border-radius: 50%; }
 
 .oblasti-detail { padding-top: 24px; }
 .rozcestnik { list-style: none; margin: 2rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
@@ -184,6 +184,9 @@ p { margin: 0 0 1em; }
 .oblast-mrizka { display: block; }
 .oblast .dnes { font-family: var(--serif); font-size: 1.4rem; line-height: 1.45; margin-bottom: 1.6rem; }
 .oblast .udelam { margin-bottom: 1.6rem; }
+.seznam-kratky { margin-top: .4rem; }
+.seznam-kratky li { font-size: 1rem; padding: .3rem 0 .3rem 1.6rem; }
+.seznam-kratky li::before { top: .78rem; width: 7px; height: 7px; }
 .oblast .zmena { border-left: 3px solid var(--zlata); padding: .2rem 0 .2rem 1.2rem; }
 .oblast-mrizka h3.popisek { font-size: .78rem; margin-bottom: .5rem; }
 .oblast-mrizka p { margin: 0; }
