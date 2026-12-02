@@ -102,14 +102,14 @@ p { margin: 0 0 1em; }
 
 .uvod { padding: 80px 0 96px; }
 .uvod .vodoznak { right: -180px; top: -120px; }
+.s-fotkou .vodoznak { right: auto; top: auto; left: -260px; bottom: -240px; }
 .uvod .obal { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; position: relative; }
 .podnadpis { font-size: 1.18rem; max-width: 34em; }
 
 .foto { position: relative; }
-.foto::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1.5px solid var(--zlata); z-index: 0; }
 .foto img, .foto .zastupna { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .foto picture { display: block; position: relative; z-index: 1; }
-.foto img { display: block; height: auto; }
+.foto img { display: block; height: auto; border-radius: 10px; }
 .zastupna { background: linear-gradient(rgba(1, 40, 64, .07), rgba(1, 40, 64, .07)), var(--kremova); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--modra); font-size: .95rem; padding: 24px; }
 
 /* Co řeším */
@@ -142,7 +142,6 @@ p { margin: 0 0 1em; }
 /* O mně krátce */
 .omne .obal { max-width: 760px; text-align: center; }
 .omne { padding: 72px 0; }
-.omne .foto::after { inset: 18px 18px -18px -18px; }
 .omne p:not(.popisek) { font-size: 1.2rem; font-family: var(--serif); line-height: 1.55; }
 
 /* Závěrečná výzva */
