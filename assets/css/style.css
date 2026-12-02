@@ -108,6 +108,8 @@ p { margin: 0 0 1em; }
 .foto { position: relative; }
 .foto::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1.5px solid var(--zlata); z-index: 0; }
 .foto img, .foto .zastupna { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.foto picture { display: block; position: relative; z-index: 1; }
+.foto img { display: block; height: auto; }
 .zastupna { background: linear-gradient(rgba(1, 40, 64, .07), rgba(1, 40, 64, .07)), var(--kremova); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--modra); font-size: .95rem; padding: 24px; }
 
 /* Co řeším */
