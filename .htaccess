@@ -1,0 +1,3 @@
+# Soubory z GitHubu, které na web nepatří
+RedirectMatch 404 /\.git
+RedirectMatch 404 /README\.md$

@@ -323,3 +323,9 @@ p { margin: 0 0 1em; }
 .pravni h3 { font-size: 1.25rem; margin: 1.6rem 0 .4rem; }
 .pravni .seznam-kratky { margin: 0 0 1em; }
 .pravni mark { background: rgba(199,142,39,.25); color: var(--text); padding: 0 .2em; }
+
+/* Mobil: růžice v úvodu s fotkou nahoře vpravo jako na ostatních stránkách, aby nebyla za fotkou */
+@media (max-width: 900px) { .s-fotkou .vodoznak { left: auto; bottom: auto; right: -180px; top: -120px; } }
+/* Malé telefony: podtitul loga na jeden řádek, větší plocha pro klepnutí v patičce */
+@media (max-width: 360px) { .logo span { letter-spacing: .08em; font-size: .64rem; } }
+.paticka .spodek a { display: inline-block; padding: 4px 0; }
