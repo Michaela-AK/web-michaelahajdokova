@@ -11,35 +11,63 @@
   <meta property="og:title" content="Michaela Hajdoková | Architektka firemních procesů">
   <meta property="og:description" content="Pomáhám majitelům rostoucích e-shopů dostat firmu z hlavy do systému.">
   <meta property="og:url" content="https://michaelahajdokova.cz/">
+  <meta property="og:image" content="https://michaelahajdokova.cz/assets/img/nahled-sdileni.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michaela Hajdoková, Architektka firemních procesů">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#012840">
   <link rel="icon" href="assets/img/ruzice.png" type="image/png">
   <link rel="preload" href="assets/fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Michaela Hajdoková, Architektka firemních procesů",
-    "url": "https://michaelahajdokova.cz/",
-    "telephone": "+420602252891",
-    "email": "michaela@michaelahajdokova.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "9. května 68",
-      "postalCode": "471 06",
-      "addressLocality": "Horní Police",
-      "addressCountry": "CZ"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://michaelahajdokova.cz/#firma",
+      "name": "Michaela Hajdoková, Architektka firemních procesů",
+      "url": "https://michaelahajdokova.cz/",
+      "image": "https://michaelahajdokova.cz/assets/img/nahled-sdileni.jpg",
+      "telephone": "+420602252891",
+      "email": "michaela@michaelahajdokova.cz",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "9. května 68",
+        "postalCode": "471 06",
+        "addressLocality": "Horní Police",
+        "addressCountry": "CZ"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/michaela-hajdokova/"
+      ],
+      "areaServed": "CZ",
+      "priceRange": "3 000 až 40 000 Kč",
+      "description": "Firemní dokumentace, zákaznická komunikace, organizace práce a automatizace procesů pro rostoucí e-shopy.",
+      "founder": {
+        "@id": "https://michaelahajdokova.cz/#michaela"
+      }
     },
-    "sameAs": ["https://www.linkedin.com/in/michaela-hajdokova/"],
-    "areaServed": "CZ",
-    "description": "Firemní dokumentace, zákaznická komunikace, organizace práce a automatizace procesů pro rostoucí e-shopy.",
-    "founder": {
+    {
       "@type": "Person",
+      "@id": "https://michaelahajdokova.cz/#michaela",
       "name": "Michaela Hajdoková",
-      "jobTitle": "Architektka firemních procesů"
+      "jobTitle": "Architektka firemních procesů",
+      "url": "https://michaelahajdokova.cz/o-mne/",
+      "image": "https://michaelahajdokova.cz/assets/img/michaela-omne-960.jpg",
+      "email": "michaela@michaelahajdokova.cz",
+      "telephone": "+420602252891",
+      "sameAs": [
+        "https://www.linkedin.com/in/michaela-hajdokova/"
+      ],
+      "worksFor": {
+        "@id": "https://michaelahajdokova.cz/#firma"
+      }
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
