@@ -344,3 +344,6 @@ p { margin: 0 0 1em; }
 .tlacitko { transition: opacity .2s, transform .2s; }
 .tlacitko:hover { transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) { .tlacitko:hover, .s-ikonou:hover .ikona { transform: none; } }
+
+/* Růžice natáčená při posouvání */
+.vodoznak { rotate: var(--natoceni, 0deg); }
