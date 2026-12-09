@@ -329,3 +329,34 @@ p { margin: 0 0 1em; }
 /* Malé telefony: podtitul loga na jeden řádek, větší plocha pro klepnutí v patičce */
 @media (max-width: 360px) { .logo span { letter-spacing: .08em; font-size: .64rem; } }
 .paticka .spodek a { display: inline-block; padding: 4px 0; }
+
+/* Tečkovaná trasa u kroků spolupráce */
+.kroky { position: relative; --trasa: 1; }
+.kroky::before {
+  content: ""; position: absolute; left: 1.4rem; top: 2.7rem; bottom: 1.2rem; width: 4px; margin-left: -2px;
+  background: radial-gradient(circle, var(--zlata) 1.6px, transparent 2px) center top / 4px 13px repeat-y;
+  clip-path: inset(0 0 calc((1 - var(--trasa)) * 100%) 0);
+}
+.kroky::after {
+  content: ""; position: absolute; left: 1.4rem; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%;
+  background: var(--zlata); box-shadow: 0 0 0 4px var(--modra), 0 0 0 5px rgba(199, 142, 39, .5);
+  top: calc(2.7rem + (100% - 3.9rem) * var(--trasa)); z-index: 0; opacity: 0; transition: opacity .3s;
+}
+.kroky.trasa-ziva::after { opacity: 1; }
+.kroky li::before { z-index: 1; background: var(--modra); padding-bottom: .3rem; }
+@media (max-width: 760px) { .kroky::before, .kroky::after { left: 1.1rem; } }
+
+/* Ikonky u kontaktů */
+.ikona { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(199, 142, 39, .7); color: var(--zlata); transition: background .2s, color .2s, transform .2s; }
+.ikona svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.s-ikonou { display: inline-flex; align-items: center; gap: .75rem; }
+.paticka .s-ikonou { padding: 3px 0; }
+.s-ikonou:hover { text-decoration: none; }
+.s-ikonou:hover .ikona { background: var(--zlata); color: var(--modra); transform: translateY(-2px); }
+.kontakt-udaje h3 { display: flex; align-items: center; gap: .7rem; }
+.kontakt-udaje .ikona { color: var(--modra); border-color: var(--zlata); }
+
+/* Jemný pohyb tlačítek na najetí */
+.tlacitko { transition: opacity .2s, transform .2s; }
+.tlacitko:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { .tlacitko:hover, .s-ikonou:hover .ikona { transform: none; } }
