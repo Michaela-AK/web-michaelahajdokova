@@ -98,7 +98,7 @@ p { margin: 0 0 1em; }
 
 /* Sekce */
 .sekce { padding: 96px 0; position: relative; overflow: hidden; }
-.vodoznak { position: absolute; pointer-events: none; opacity: .14; width: 560px; height: 560px; background: var(--zlata); -webkit-mask: url("../img/ruzice.png") no-repeat center / contain; mask: url("../img/ruzice.png") no-repeat center / contain; }
+.vodoznak { position: absolute; pointer-events: none; width: 560px; height: 560px; background: rgba(199, 142, 39, .14); -webkit-mask: url("../img/ruzice.png") no-repeat center / contain; mask: url("../img/ruzice.png") no-repeat center / contain; }
 
 .uvod { padding: 80px 0 96px; }
 .uvod .vodoznak { right: -180px; top: -120px; }
@@ -130,7 +130,7 @@ p { margin: 0 0 1em; }
 
 /* Reference */
 .reference { background: var(--modra); color: var(--kremova); text-align: center; padding: 120px 0; position: relative; overflow: hidden; }
-.reference .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 620px; height: 620px; background: var(--kremova); opacity: .09; }
+.reference .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 620px; height: 620px; background: rgba(246, 242, 236, .09); }
 .reference .obal { position: relative; }
 .reference blockquote { margin: 0 auto; max-width: 50rem; }
 .reference blockquote p { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 2.7vw, 2.05rem); line-height: 1.45; margin-bottom: 1.6rem; }
@@ -145,7 +145,7 @@ p { margin: 0 0 1em; }
 
 /* Závěrečná výzva */
 .vyzva { background: var(--svetla); text-align: center; }
-.vyzva .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 640px; height: 640px; opacity: .09; }
+.vyzva .vodoznak { left: 50%; top: 50%; transform: translate(-50%, -50%); width: 640px; height: 640px; background: rgba(199, 142, 39, .09); }
 .vyzva .obal { position: relative; max-width: 780px; }
 .vyzva .zlata-linka { margin: 1.4rem auto; }
 .vyzva .tlacitko { margin-top: .6rem; }
