@@ -141,6 +141,7 @@ p { margin: 0 0 1em; }
 .faze-cena strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.4rem; }
 .faze-cena span { font-size: .92rem; opacity: .8; }
 .faze-odkaz { margin: 2.6rem 0 0; }
+@media (max-width: 600px) { .studie-citat { padding: 28px 24px; } }
 @media (max-width: 900px) { .faze { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
 .dlazdice p { margin: 0; }
 
@@ -303,7 +304,19 @@ p { margin: 0 0 1em; }
 .reference-vice blockquote + blockquote { margin-top: 88px; }
 .reference-vice blockquote p { font-size: clamp(1.3rem, 2.2vw, 1.65rem); }
 .reference-vice cite { display: block; }
-.reference-vice .overit { display: inline-block; margin-top: .8rem; color: var(--kremova); font-size: .92rem; text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 4px; }
+.studie { padding-top: 24px; }
+.studie .obal { max-width: 860px; }
+.studie h2 { margin-bottom: 1.4rem; }
+.studie .studie-uvod { font-family: var(--serif); font-size: 1.4rem; line-height: 1.45; margin-bottom: 2.4rem; }
+.studie h3.popisek { font-size: .78rem; margin: 2rem 0 .5rem; }
+.studie p { font-size: 1.08rem; }
+.studie-citat { background: var(--modra); color: var(--kremova); border-radius: 10px; margin: 3rem 0 0; padding: 40px 44px; }
+.studie-citat p { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; line-height: 1.5; margin: 0 0 1.2rem; }
+.studie-citat p::before { content: "„"; color: var(--zlata); }
+.studie-citat p::after { content: "“"; color: var(--zlata); }
+.studie-citat cite { font-style: normal; font-family: var(--serif); font-size: 1.2rem; color: var(--zlata); }
+.reference .ref-vysledek { font-size: 1.1rem; margin: 1.4rem 0 .2rem; }
+.reference > .obal > .overit, .reference-vice .overit { display: inline-block; margin-top: .8rem; color: var(--kremova); font-size: .92rem; text-decoration: underline; text-decoration-color: var(--zlata); text-underline-offset: 4px; }
 
 /* O mně */
 .text-sekce .obal > *, .jak-pracuji .obal > * { max-width: 760px; }
