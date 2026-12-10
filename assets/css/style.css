@@ -141,7 +141,7 @@ p { margin: 0 0 1em; }
 /* O mně krátce */
 .omne .obal { max-width: 760px; text-align: center; }
 .omne { padding: 72px 0; }
-.omne p:not(.popisek) { font-size: 1.2rem; font-family: var(--serif); line-height: 1.55; }
+.omne p:not(.popisek) { font-size: 1.12rem; line-height: 1.7; }
 
 /* Závěrečná výzva */
 .vyzva { background: var(--svetla); text-align: center; }
