@@ -126,6 +126,22 @@ p { margin: 0 0 1em; }
 .cta-skupina { display: inline-flex; flex-direction: column; align-items: center; }
 .cta-skupina .drobne { margin-bottom: 0; }
 .dlazdice h3 { margin-bottom: .6rem; }
+.znate-uvod { padding: 24px 0 72px; }
+.znate-uvod .obal { max-width: 760px; }
+.znate-uvod h2 { text-align: center; }
+.znate-zaver { font-family: var(--serif); font-size: 1.4rem; line-height: 1.45; margin: 1.6rem 0 0; }
+.jak-uvod { padding-top: 24px; }
+.jak-uvod .uvod-sekce { max-width: 40em; margin: 0 auto 48px; text-align: center; }
+.jak-uvod .uvod-sekce p { font-family: var(--serif); font-size: 1.35rem; margin: .8rem 0 0; }
+.faze { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.faze-karta { display: flex; flex-direction: column; border: 1px solid var(--linka); border-radius: 10px; padding: 30px 28px 26px; }
+.faze-karta h3 { margin-bottom: .6rem; }
+.faze-karta p { margin: 0; flex: 1; }
+.faze-karta .faze-cena { flex: 0; margin-top: 1.4rem; padding-top: 1rem; }
+.faze-cena strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.4rem; }
+.faze-cena span { font-size: .92rem; opacity: .8; }
+.faze-odkaz { margin: 2.6rem 0 0; }
+@media (max-width: 900px) { .faze { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
 .dlazdice p { margin: 0; }
 
 /* Reference */
