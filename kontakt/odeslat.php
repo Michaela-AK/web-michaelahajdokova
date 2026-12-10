@@ -14,15 +14,16 @@ $jmeno  = trim((string)($_POST['jmeno'] ?? ''));
 $email  = trim((string)($_POST['email'] ?? ''));
 $zprava = trim((string)($_POST['zprava'] ?? ''));
 $telefon = trim(str_replace(["\r", "\n"], ' ', (string)($_POST['telefon'] ?? '')));
+$adresaWebu = trim(str_replace(["\r", "\n"], ' ', (string)($_POST['adresa_webu'] ?? '')));
 
 $jmeno = str_replace(["\r", "\n"], ' ', $jmeno);
 if ($jmeno === '' || $zprava === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)
-    || mb_strlen($jmeno) > 200 || mb_strlen($telefon) > 40 || mb_strlen($zprava) > 10000) {
+    || mb_strlen($jmeno) > 200 || mb_strlen($telefon) > 40 || mb_strlen($adresaWebu) > 300 || mb_strlen($zprava) > 10000) {
     presmeruj('chyba/');
 }
 
 $predmet = '=?UTF-8?B?' . base64_encode('Zpráva z webu od ' . $jmeno) . '?=';
-$telo = "Jméno: $jmeno\nE-mail: $email\nTelefon: " . ($telefon !== '' ? $telefon : 'nevyplněn') . "\n\n$zprava\n";
+$telo = "Jméno: $jmeno\nE-mail: $email\nTelefon: " . ($telefon !== '' ? $telefon : 'nevyplněn') . "\nWeb: " . ($adresaWebu !== '' ? $adresaWebu : 'nevyplněn') . "\n\n$zprava\n";
 $hlavicky = "From: Web michaelahajdokova.cz <$od>\r\n"
           . "Reply-To: $email\r\n"
           . "MIME-Version: 1.0\r\n"
