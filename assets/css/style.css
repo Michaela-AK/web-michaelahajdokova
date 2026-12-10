@@ -308,6 +308,8 @@ p { margin: 0 0 1em; }
 /* O mně */
 .text-sekce .obal > *, .jak-pracuji .obal > * { max-width: 760px; }
 .text-sekce { padding-top: 40px; }
+.s-fotkou + .text-sekce { padding-top: 0; }
+.s-fotkou:has(+ .text-sekce) { padding-bottom: 72px; }
 .text-sekce h2 { margin-bottom: 1.6rem; }
 .text-sekce p { font-size: 1.1rem; }
 .osobne { padding-top: 80px; padding-bottom: 24px; }
