@@ -310,6 +310,10 @@ p { margin: 0 0 1em; }
 .studie .studie-uvod { font-family: var(--serif); font-size: 1.4rem; line-height: 1.45; margin-bottom: 2.4rem; }
 .studie h3.popisek { font-size: .78rem; margin: 2rem 0 .5rem; }
 .studie p { font-size: 1.08rem; }
+.studie-cislo { background: var(--modra); color: var(--kremova); border-radius: 10px; padding: 32px 40px; margin: 0 0 2rem; }
+.studie-cislo strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 2.8rem; line-height: 1.1; color: var(--zlata); margin-bottom: .5rem; }
+.studie-cislo span { display: block; font-family: var(--serif); font-size: 1.2rem; }
+@media (max-width: 600px) { .studie-cislo { padding: 26px 24px; } .studie-cislo strong { font-size: 2.2rem; } }
 .studie-citat { background: var(--modra); color: var(--kremova); border-radius: 10px; margin: 3rem 0 0; padding: 40px 44px; }
 .studie-citat p { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; line-height: 1.5; margin: 0 0 1.2rem; }
 .studie-citat p::before { content: "„"; color: var(--zlata); }
